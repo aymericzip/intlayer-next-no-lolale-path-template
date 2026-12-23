@@ -1,57 +1,57 @@
-import { type Dictionary, t } from "intlayer";
+import { type Dictionary, t } from 'intlayer';
 
 const pageContent = {
-  key: "page",
+  key: 'page',
   content: {
-    title: t({
-      en: "To get started, edit the page.tsx file.",
-      fr: "Pour commencer, modifiez le fichier page.tsx.",
-      es: "Para empezar, edita el archivo page.tsx.",
-    }),
-    description: t({
-      en: "Looking for a starting point or more instructions? Head over to",
-      fr: "Vous cherchez un point de départ ou plus d'instructions ? Rendez-vous sur",
-      es: "¿Buscas un punto de partida o más instrucciones? Dirígete a",
-    }),
-    templates: t({
-      en: "Templates",
-      fr: "Modèles",
-      es: "Plantillas",
-    }),
-    or: t({
-      en: "or the",
-      fr: "ou le",
-      es: "o el",
-    }),
-    learning: t({
-      en: "Learning",
-      fr: "Apprentissage",
-      es: "Aprendizaje",
-    }),
     center: t({
-      en: "center.",
-      fr: "centre.",
-      es: "centro.",
+      en: 'center.',
+      es: 'centro.',
+      fr: 'centre.',
     }),
     deployNow: t({
-      en: "Deploy Now",
-      fr: "Déployer maintenant",
-      es: "Desplegar ahora",
+      en: 'Deploy Now',
+      es: 'Desplegar ahora',
+      fr: 'Déployer maintenant',
+    }),
+    description: t({
+      en: 'Looking for a starting point or more instructions? Head over to',
+      es: '¿Buscas un punto de partida o más instrucciones? Dirígete a',
+      fr: "Vous cherchez un point de départ ou plus d'instructions ? Rendez-vous sur",
     }),
     documentation: t({
-      en: "Documentation",
-      fr: "Documentation",
-      es: "Documentación",
+      en: 'Documentation',
+      es: 'Documentación',
+      fr: 'Documentation',
+    }),
+    learning: t({
+      en: 'Learning',
+      es: 'Aprendizaje',
+      fr: 'Apprentissage',
     }),
     nextjsLogo: t({
-      en: "Next.js logo",
-      fr: "Logo Next.js",
-      es: "Logo Next.js",
+      en: 'Next.js logo',
+      es: 'Logo Next.js',
+      fr: 'Logo Next.js',
+    }),
+    or: t({
+      en: 'or the',
+      es: 'o el',
+      fr: 'ou le',
+    }),
+    templates: t({
+      en: 'Templates',
+      es: 'Plantillas',
+      fr: 'Modèles',
+    }),
+    title: t({
+      en: 'To get started, edit the page.tsx file.',
+      es: 'Para empezar, edita el archivo page.tsx.',
+      fr: 'Pour commencer, modifiez le fichier page.tsx.',
     }),
     vercelLogo: t({
-      en: "Vercel logomark",
-      fr: "Logomark Vercel",
-      es: "Logomark Vercel",
+      en: 'Vercel logomark',
+      es: 'Logomark Vercel',
+      fr: 'Logomark Vercel',
     }),
   },
 } satisfies Dictionary;

@@ -1,6 +1,6 @@
-import Fuse, { type IFuseOptions } from "fuse.js";
-import { getLocaleName, locales, Locales, type LocalesValues } from "intlayer";
-import { useCallback, useMemo, useState } from "react";
+import Fuse, { type IFuseOptions } from 'fuse.js';
+import { getLocaleName, Locales, type LocalesValues, locales } from 'intlayer';
+import { useCallback, useMemo, useState } from 'react';
 
 type MultilingualAvailableLocales = {
   locale: LocalesValues;
@@ -11,7 +11,7 @@ type MultilingualAvailableLocales = {
 
 export const useLocaleSearch = (
   availableLocales: LocalesValues[] = locales,
-  locale: LocalesValues = Locales.ENGLISH,
+  locale: LocalesValues = Locales.ENGLISH
 ) => {
   const multilingualAvailableLocales: MultilingualAvailableLocales[] = useMemo(
     () =>
@@ -26,7 +26,7 @@ export const useLocaleSearch = (
           ownLocaleName,
         };
       }),
-    [locale, availableLocales],
+    [locale, availableLocales]
   );
 
   const [searchResults, setSearchResults] = useState<
@@ -37,10 +37,10 @@ export const useLocaleSearch = (
   const fuse = useMemo(() => {
     const fuseOptions: IFuseOptions<MultilingualAvailableLocales> = {
       keys: [
-        { name: "ownLocaleName", weight: 0.4 },
-        { name: "englishName", weight: 0.2 },
-        { name: "currentLocaleName", weight: 0.2 },
-        { name: "locale", weight: 0.2 },
+        { name: 'ownLocaleName', weight: 0.4 },
+        { name: 'englishName', weight: 0.2 },
+        { name: 'currentLocaleName', weight: 0.2 },
+        { name: 'locale', weight: 0.2 },
       ],
       threshold: 0.02, // Defines how fuzzy the matching should be (lower is more strict)
     };
@@ -60,7 +60,7 @@ export const useLocaleSearch = (
         setSearchResults(multilingualAvailableLocales);
       }
     },
-    [fuse, multilingualAvailableLocales],
+    [fuse, multilingualAvailableLocales]
   );
 
   return { searchResults, handleSearch };

@@ -1,14 +1,14 @@
-import type { Metadata } from "next";
-import type { ReactNode } from "react";
-import "./globals.css";
-import { IntlayerProvider } from "next-intlayer";
-import { getHTMLTextDir, getIntlayer } from "intlayer";
-export { generateStaticParams } from "next-intlayer";
-import { getLocale } from "next-intlayer/server";
+import { getHTMLTextDir, getIntlayer } from 'intlayer';
+import type { Metadata } from 'next';
+import './globals.css';
+import { getLocale, IntlayerProvider } from 'next-intlayer/server';
+import type { ReactNode } from 'react';
+
+export { generateStaticParams } from 'next-intlayer';
 
 export const generateMetadata = async (): Promise<Metadata> => {
   const locale = await getLocale();
-  const { title, description, keywords } = getIntlayer("metadata", locale);
+  const { title, description, keywords } = getIntlayer('metadata', locale);
 
   return {
     title,
@@ -26,9 +26,9 @@ const RootLayout = async ({
 
   return (
     <html lang={locale} dir={getHTMLTextDir(locale)}>
-      <IntlayerProvider defaultLocale={locale}>
-        <body>{children}</body>
-      </IntlayerProvider>
+      <body>
+        <IntlayerProvider locale={locale}>{children}</IntlayerProvider>
+      </body>
     </html>
   );
 };
