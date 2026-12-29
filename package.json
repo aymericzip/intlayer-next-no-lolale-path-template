@@ -15,20 +15,20 @@
   },
   "dependencies": {
     "fuse.js": "7.5.0",
-    "intlayer": "canary",
+    "intlayer": "latest",
     "next": "16.5.3",
-    "next-intlayer": "canary",
+    "next-intlayer": "latest",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@intlayer/swc": "canary",
+    "@intlayer/swc": "latest",
     "@tailwindcss/postcss": "4.3.5",
     "@types/node": "^26",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "eslint-config-next": "16.5.3",
-    "intlayer-editor": "canary",
+    "intlayer-editor": "latest",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3"
   }
